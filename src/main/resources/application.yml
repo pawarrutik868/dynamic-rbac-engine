@@ -1,0 +1,36 @@
+
+spring:
+  application:
+    name: dynamic-rbac-engine
+
+  datasource:
+    url: jdbc:h2:file:./data/rbacdb
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+    open-in-view: false
+
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+
+server:
+  port: 8080
+
+app:
+  bootstrap:
+    admin:
+      username: ${RBAC_ADMIN_USERNAME:}
+      password: ${RBAC_ADMIN_PASSWORD:}
+    test-user:
+      username: ${RBAC_TEST_USERNAME:}
+      password: ${RBAC_TEST_PASSWORD:}
