@@ -263,3 +263,5 @@ The latest JaCoCo report shows **86% instruction coverage**, exceeding the assig
 - Deployment to a cloud platform
 - Extended integration testing
 - Continuous integration and quality analysis using SonarQube
+
+**Jenkins Poll SCM automation testing.
